@@ -6,7 +6,7 @@
 🐚 You can ask me about anything as long as I can help you with the question you ask! 🐳
 
 <div align="center">
-  <img src="kanio.png" alt="KaniOS" />
+  <img src="---kanio.png" alt="KaniOS" />
 </div>
 
 
