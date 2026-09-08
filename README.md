@@ -3,9 +3,6 @@ I defy the odds as proof that even if my journey is shattered, I will remain in 
 - me
 ```
 
-
-is that good?
-
 <h1 align="center">💫 About Me</h1>
 
 🦀 Why crab? Because it's cute. <br>
