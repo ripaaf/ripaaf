@@ -1,5 +1,5 @@
 ```
-I defy the odds as proof that even if my journey is shattered, I will remain in the farm building as a developer
+I defy the odds as proof that even if my journey is shattered, I will remain in the farm and building as a developer
 - me
 ```
 
