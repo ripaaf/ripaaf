@@ -179,15 +179,34 @@ I defy the odds as proof that even if my journey is shattered, I will remain in 
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ripaaf&theme=maroongold&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top languages" />
 </p>
 
-<h3 align="center">📌 Featured Repos</h3>
+ <h3 align="center">📌 Featured Repos</h3>
 
-<div align="center">  
-| Project | Description | Repository |
-|:--|:--|:--|
-| 🔊 **OPi Sound Tab** | a full soundboard, voice studio and mixer. | [View Repository](https://github.com/ripaaf/opi-sound-tab) |
-| 🔋 **UPS Orange Pi Zero 3W** | UPS project for Orange Pi Zero 3W. | [View Repository](https://github.com/ripaaf/ups-orangepizero3w) |
-| 📦 **Fair Sorting** | a project for easy managing for photo. | [View Repository](https://github.com/ripaaf/fair-sorting) |
-</div>
+<table align="center">
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Description</th>
+      <th>Repository</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>🔊 <b>OPi Sound Tab</b></td>
+      <td>A full soundboard, voice studio and mixer.</td>
+      <td><a href="https://github.com/ripaaf/opi-sound-tab">View Repository ↗</a></td>
+    </tr>
+    <tr>
+      <td>🔋 <b>UPS Orange Pi Zero 3W</b></td>
+      <td>UPS project for Orange Pi Zero 3W.</td>
+      <td><a href="https://github.com/ripaaf/ups-orangepizero3w">View Repository ↗</a></td>
+    </tr>
+    <tr>
+      <td>📦 <b>Fair Sorting</b></td>
+      <td>A project for easy photo management.</td>
+      <td><a href="https://github.com/ripaaf/fair-sorting">View Repository ↗</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
