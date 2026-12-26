@@ -5,7 +5,7 @@ I defy the odds as proof that even if my journey is shattered, I will remain in 
 
 <h1 align="center">💫 About Me</h1>
 
-<p align="center">
+<p align="left">
 🦀 Why crab? Because it's cute.<br>
 🕹️ I'm interested in PHP, Python, HTML, and CSS to learn more about.<br>
 🍰 I like sweet foods like crepes, dorayaki, soufflé pancakes, etc.<br>
