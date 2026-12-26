@@ -181,12 +181,13 @@ I defy the odds as proof that even if my journey is shattered, I will remain in 
 
 <h3 align="center">📌 Featured Repos</h3>
 
-
+<div align="center">  
 | Project | Description | Repository |
 |:--|:--|:--|
 | 🔊 **OPi Sound Tab** | a full soundboard, voice studio and mixer. | [View Repository](https://github.com/ripaaf/opi-sound-tab) |
 | 🔋 **UPS Orange Pi Zero 3W** | UPS project for Orange Pi Zero 3W. | [View Repository](https://github.com/ripaaf/ups-orangepizero3w) |
 | 📦 **Fair Sorting** | a project for easy managing for photo. | [View Repository](https://github.com/ripaaf/fair-sorting) |
+</div>
 
 ---
 
