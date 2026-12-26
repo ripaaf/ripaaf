@@ -179,7 +179,7 @@ I defy the odds as proof that even if my journey is shattered, I will remain in 
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ripaaf&theme=maroongold&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top languages" />
 </p>
 
- <h3 align="center">📌 Featured Repos</h3>
+ <h2 align="center">📌 Featured Repos</h3>
 
 <table align="center">
   <thead>
@@ -208,7 +208,7 @@ I defy the odds as proof that even if my journey is shattered, I will remain in 
   </tbody>
 </table>
 
----
+
 
 <h2 align="center">💰 You can help me by Donating</h2>
 
