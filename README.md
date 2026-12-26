@@ -181,17 +181,12 @@ I defy the odds as proof that even if my journey is shattered, I will remain in 
 
 <h3 align="center">📌 Featured Repos</h3>
 
-<!-- <p align="center">
-  <a href="https://github.com/ripaaf/fair-sorting">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ripaaf&repo=fair-sorting&theme=radical" alt="fair-sorting" />
-  </a>
-  <a href="https://github.com/ripaaf/esp32s3-matrix-toy">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ripaaf&repo=opi-sound-tab&theme=radical" alt="OSP 2" />
-  </a>
-  <a href="https://github.com/ripaaf/anime-image-checker">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ripaaf&repo=anime-image-checker&theme=radical" alt="anime-image-checker" />
-  </a>
-</p> -->
+
+| Project | Description | Repository |
+|:--|:--|:--|
+| 🔊 **OPi Sound Tab** | a full soundboard, voice studio and mixer. | [View Repository](https://github.com/ripaaf/opi-sound-tab) |
+| 🔋 **UPS Orange Pi Zero 3W** | UPS project for Orange Pi Zero 3W. | [View Repository](https://github.com/ripaaf/ups-orangepizero3w) |
+| 📦 **Fair Sorting** | a project for easy managing for photo. | [View Repository](https://github.com/ripaaf/fair-sorting) |
 
 ---
 
