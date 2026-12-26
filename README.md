@@ -181,7 +181,7 @@ I defy the odds as proof that even if my journey is shattered, I will remain in 
 
 <h3 align="center">📌 Featured Repos</h3>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/ripaaf/fair-sorting">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=ripaaf&repo=fair-sorting&theme=radical" alt="fair-sorting" />
   </a>
@@ -191,7 +191,7 @@ I defy the odds as proof that even if my journey is shattered, I will remain in 
   <a href="https://github.com/ripaaf/anime-image-checker">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=ripaaf&repo=anime-image-checker&theme=radical" alt="anime-image-checker" />
   </a>
-</p>
+</p> -->
 
 ---
 
