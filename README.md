@@ -30,7 +30,7 @@ I defy the odds as proof that even if my journey is shattered, I will remain in 
   </a>
 </p>
 
----
+
 
 <h1 align="center">💻 Tech Stack</h1>
 
